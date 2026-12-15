@@ -7,6 +7,7 @@
 - [🔗 바로가기](#-바로가기)
 - [📖 가이드 읽는 법](#-가이드-읽는-법)
 - [📅 전체 일정 & 가이드](#-전체-일정--가이드)
+- [🎬 필수영상 모음](#-필수영상-모음)
 - [📚 강의 시리즈 모음](#-강의-시리즈-모음)
 - [🗂️ 폴더 구조](#️-폴더-구조)
 
@@ -166,6 +167,147 @@
 | 날짜 | 요일 | 오늘 배운 내용 | 수업 (강의 노트) | 과제 | 스터디 가이드 |
 |---|---|---|---|---|---|
 | [2027-01-11](https://www.slog.gg/p/16#2027-01-11) | 월 | 프로젝트 2: 자율 REST API 구현 | [프로젝트 2] - 자율 REST API 구현 프로젝트 | 📝 | ⏳ 예정 |
+
+## 🎬 필수영상 모음
+
+코스 페이지에 올라온 필수영상 134개를 날짜순으로 모았어요. **영상**을 누르면 유튜브(또는 강의 페이지)로 이동해요.
+
+| 날짜 | 영상 | 무슨 내용 |
+|---|---|---|
+| [10/15](https://www.slog.gg/p/16#2026-10-15) | [몰입코딩 - 자바 입문 — 변수에서 함수까지](https://www.youtube.com/playlist?list=PLE0hRBClSk5Jw1MjHsMasMV4-GMl-k9rn) | 자바 기초 문법 재생목록 (변수 → 조건문·반복문 → 함수) |
+|  | [기본 개발용어 알아보기](https://youtu.be/GYmuQJiPeM4) | 개발자들이 자주 쓰는 기본 용어 정리 |
+|  | [변수와 값! 개발의 기본 중의 기본이 되는 개념이죠~! 쉽게 설명합니다](https://youtu.be/jOI2GG4hVz4) | 변수와 값이 무엇인지 (프로그래밍의 기본) |
+|  | [프로그램의 에러는 왜 일어날까요?](https://youtu.be/OlnZsgwWHu0) | 프로그램 에러가 왜 생기는지 (컴파일 에러 vs 런타임 에러) |
+| [10/16](https://www.slog.gg/p/16#2026-10-16) | [몰입코딩 - 자바 클래스와 객체](https://www.youtube.com/playlist?list=PLE0hRBClSk5IpQc2lpjjT0wDdUCateB1I) | 자바 클래스와 객체 재생목록 |
+|  | [객체지향 프로그래밍이 뭔가요?](https://youtu.be/vrhIxBWSJ04) | 객체지향 프로그래밍(OOP)이 무엇인지 |
+|  | [객체와 클래스 완벽 설명!! 더 이상 헷갈려 하시지 마시고 들어보세요~](https://youtu.be/1pZjXnev45A) | 클래스(설계도)와 객체(실물)의 차이 |
+|  | [\[10분 테코톡\] 데이지의 this](https://youtu.be/WXkWsftrUU4) | 자바 this 키워드가 가리키는 것 |
+| [10/19](https://www.slog.gg/p/16#2026-10-19) | [제대로 파는 자바 - Java 끝장내기](https://youtu.be/iN22AgS_Chk) | 자바 문법 전체를 한 번에 훑는 총정리 강의 |
+|  | [자바 무료 강의 2시간 완성 (1분 자바)](https://youtu.be/DNCBaeCoMug) | 자바 핵심 문법 2시간 압축 강의 |
+|  | [재귀함수가 뭔가요? (Feat. 하노이의 탑)](https://youtu.be/aPYE0anPZqI) | 재귀함수 개념 (하노이의 탑 예제) |
+|  | [시간복잡도(time complexity)를 알차게 설명합니다! 빅 오(Big O)…](https://youtu.be/tTFoClBZutw) | 시간복잡도와 빅오(Big O) 표기법 |
+| [10/20](https://www.slog.gg/p/16#2026-10-20) | [깃. 깃허브. 기초개념 잡아드림. 5분 순삭.](https://youtu.be/YFNQwo7iTNc) | Git과 GitHub 기초 개념 5분 요약 |
+|  | [Git과 Github 개념 및 코드 관리 사용 설명서 + VScode에서 사용 방…](https://youtu.be/HXsKNIz0VRk) | Git·GitHub로 코드 관리하는 법 (VSCode 사용법 포함) |
+|  | [인텔리제이에서 특정 소스코드를 공유하는 쉬운 방법, gist.github.com](https://youtu.be/6184neSFnYA) | gist.github.com으로 코드 조각 공유하기 |
+|  | [빌더 == 기획자 + 다자이너 + 개발자 + 퍼블리셔, 우리는 빌더가 되어야 합니…](https://youtu.be/jwlo_6UzxFo) | 기획·디자인·개발을 혼자 다 하는 '빌더'가 되자 (동기부여) |
+| [10/21](https://www.slog.gg/p/16#2026-10-21) | [JVM, JRE, JDK가 뭔가요?](https://youtu.be/VvVruEDCSSY) | JVM·JRE·JDK의 차이 |
+|  | [\[볼륨주의\] 문자 인코딩, 유니코드, UTF-8이 뭔가요?](https://youtu.be/1jo6q4dihoU) | 문자 인코딩, 유니코드, UTF-8 |
+|  | [자료형과 정적/동적 타입 (+ 컴파일/인터프리터 언어와의 관계)](https://youtu.be/50N_NiDUKpw) | 자료형, 정적/동적 타입, 컴파일/인터프리터 언어 |
+|  | [부동소수점 (+ 실수계산 오차가 생기는 이유)](https://youtu.be/ZQDsWySjY6g) | 부동소수점과 실수 계산 오차(0.1+0.2≠0.3)가 생기는 이유 |
+|  | [프로세스는 뭐고 스레드는 뭔가요?](https://youtu.be/iks_Xb9DtTM) | 프로세스와 스레드의 차이 |
+| [10/22](https://www.slog.gg/p/16#2026-10-22) | [\[10분 테코톡\] 배럴의 가상 메모리](https://youtu.be/5pEDL6c--_k) | 가상 메모리 개념 |
+|  | [가비지 컬렉터가 뭐하는 건가요? (Feat. 메모리 관리)](https://youtu.be/24f2-eJAeII) | 가비지 컬렉터(GC)와 메모리 관리 |
+|  | [\[10분 테코톡\] 무민의 JVM Stack & Heap](https://youtu.be/UzaGOXKVhwU) | JVM의 스택(Stack)과 힙(Heap) |
+|  | [변수와 객체와 메모리의 관계! 자바를 예로 들어 변수와 객체는 메모리에 어떻…](https://youtu.be/GIsr_r8XztQ) | 변수와 객체가 메모리에 저장되는 방식 (자바 예제) |
+|  | [자바에서 래퍼 클래스 캐싱 총정리! (Wrapper class caching)](https://youtu.be/im17AoV0zOc) | 래퍼 클래스 캐싱 (Integer를 ==로 비교할 때 함정) |
+|  | [인텔리제이의 디버그 모드에서 메모리 상황을 보고 싶다면 자바 비주얼라이저 플러그인…](https://youtu.be/HETpJr_MQDk) | Java Visualizer 플러그인으로 디버깅 중 메모리 보기 |
+| [10/23](https://www.slog.gg/p/16#2026-10-23) | [함수형 프로그래밍이 뭔가요?](https://youtu.be/jVG5jvOzu9Y) | 함수형 프로그래밍 개념 |
+|  | [\[10분 테코톡\] 차리의 Stream](https://youtu.be/rbm87IFpwvQ) | 자바 Stream API |
+|  | [자바 오토박싱과 언박싱 개념, 원리, 주의 사항 총 정리! 예제 많음! (auto…](https://youtu.be/iMeryQgAf-M) | 오토박싱/언박싱 개념과 주의점 |
+|  | [\[10분 테코톡\] 웨지의 OOP](https://youtu.be/3etKkkna-f0) | 객체지향(OOP)의 핵심 개념 |
+| [10/26](https://www.slog.gg/p/16#2026-10-26) | [TDD 방식으로 자바 텍스트 게시판 구현하는 방법, 1/2](https://youtu.be/48XHlyQqsew) | TDD로 자바 텍스트 게시판 만들기 1부 |
+|  | [TDD 방식으로 자바 텍스트 게시판 구현하는 방법, 2/2](https://youtu.be/ugVSYWMfwwY) | TDD로 자바 텍스트 게시판 만들기 2부 |
+|  | ["데브코스에 참여하며 혼자 만든 앱으로 기업이 먼저 연락왔습니다" - 프로그래머스…](https://youtu.be/-u71GyH5cGY) | 데브코스 수료생 이야기: 혼자 만든 앱으로 취업 (동기부여) |
+| [10/27](https://www.slog.gg/p/16#2026-10-27) | [\[10분 테코톡\] 히히의 OSI 7 Layer](https://youtu.be/1pfTxp25MA8) | OSI 7계층 (네트워크 계층 구조) |
+|  | [\[10분 테코톡\] 르윈의 TCP UDP](https://youtu.be/ikDVGYp5dhg) | TCP와 UDP의 차이 |
+|  | [\[10분 테코톡\] 코다의 Process vs Thread](https://youtu.be/1grtWKqTn50) | 프로세스 vs 스레드 |
+|  | [네트워크와 인터넷 개념 설명! 인터넷 동작 방식도 설명! ISP도 설명! 전체 큰…](https://youtu.be/oFKYzp6gGfc) | 네트워크와 인터넷 동작 방식, ISP |
+|  | [BJ.60 byte-stream protocol vs message-oriente…](https://youtu.be/lLb2lMQpKbY) | 바이트 스트림 vs 메시지 지향 프로토콜 (TCP vs UDP) |
+| [10/28](https://www.slog.gg/p/16#2026-10-28) | [프로세스, 스레드, 멀티태스킹, 멀티스레딩, 멀티프로세싱, 멀티프로그래밍, 이 모…](https://youtu.be/QmtYKZC0lMU) | 멀티태스킹·멀티스레딩·멀티프로세싱·멀티프로그래밍 용어 정리 |
+|  | [BJ.59 소켓 식별 예제를 통해 segment datagram packet fr…](https://youtu.be/eveNtda0_yk) | 소켓 식별과 segment·datagram·packet·frame 구분 |
+|  | [\[입문용\] 프로토콜과 OSI 7 layer 설명! 네트워크의 기능들이 어떻게 구조…](https://youtu.be/6l7xP7AnB64) | 프로토콜과 OSI 7계층 입문 |
+|  | [XML, JSON, YAML이 뭔가요?](https://youtu.be/55FrHTNjTCc) | XML, JSON, YAML이 무엇인지 |
+|  | [\[10분 테코톡\] 드라고의 XML과 JSON](https://youtu.be/Wk2qrnCzIhs) | XML과 JSON 비교 |
+| [10/29](https://www.slog.gg/p/16#2026-10-29) | [비개발자 바이브코더를 위해 만든, 가볍게 들어도 깊게 남는 프론트엔드 기본 지식](https://www.youtube.com/watch?v=Kl5EcYd3G2E&list=PL_2HfE1lhmxLu5t30RgaPHpv0UzXM8EsJ&index=2) | 프론트엔드 기본 지식 개괄 (브라우저, HTML/CSS/JS) |
+|  | [\[고정댓글 필독\] HTML, CSS, JavaScript가 뭔가요?](https://youtu.be/ffENjt7aEdc) | HTML·CSS·JavaScript 각각의 역할 |
+|  | [웹개발 필수개념! DOM이 뭔가요? (+ Web API)](https://youtu.be/mFawNZz_Uu0) | DOM과 Web API |
+|  | [MVC 웹 프레임워크가 뭔가요?](https://youtu.be/AERY1ZGoYc8) | MVC 웹 프레임워크 (Model·View·Controller) |
+|  | [\[10분 테코톡\] 올레의 JPA와 JDBC](https://youtu.be/Ppqc3qN75EE) | JPA와 JDBC의 차이 |
+| [11/02](https://www.slog.gg/p/16#2026-11-02) | [여기까지 알면 비개발자 바이브코더도 풀스택 개발자 만큼 아는거에요 (DB와 스토리…](https://www.youtube.com/watch?v=yFuxjOHKips&list=PL_2HfE1lhmxLu5t30RgaPHpv0UzXM8EsJ&index=4) | DB와 스토리지 기본 지식 |
+|  | [백엔드에서 사용되는 데이터베이스(database) 기본 개념을 설명합니다~ 중요한…](https://youtu.be/aL0XXc1yGPs) | 데이터베이스 기본 개념 |
+|  | [관계형 데이터베이스(relational database)개념과 relation,…](https://youtu.be/gjcbqZjlXjM) | 관계형 DB 개념: relation, 기본키(PK), 외래키(FK), 제약조건 |
+|  | [관계형 데이터 모델링 - 1. 수업소개](https://youtu.be/1d38YZKCM88?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=1) | 데이터 모델링 1: 수업 소개 |
+| [11/03](https://www.slog.gg/p/16#2026-11-03) | [관계형 데이터 모델링 - 2. 전체 흐름](https://youtu.be/zZmRQHgLhMo?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=2) | 데이터 모델링 2: 모델링 전체 흐름 (개념→논리→물리) |
+|  | [관계형 데이터 모델링 - 3.1. 업무파악 : 인트로](https://youtu.be/EuJVVOXrOSI?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=3) | 데이터 모델링 3.1: 업무 파악 인트로 |
+|  | [관계형 데이터 모델링 - 3.2. 기획](https://youtu.be/rWEaUh4DjUo?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=4) | 데이터 모델링 3.2: 기획 |
+|  | [관계형 데이터 모델링 - 4.1. 개념적 데이터 모델링 ᄉ…](https://youtu.be/moAXl6fvDO0?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=5) | 데이터 모델링 4.1: 개념적 데이터 모델링 소개 |
+|  | [관계형 데이터 모델링 - 4.2. 관계형 데이터베이스 다우…](https://youtu.be/hbZ96tnbN4M?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=6) | 데이터 모델링 4.2: 관계형 DB의 구조 (표, 행, 열) |
+| [11/04](https://www.slog.gg/p/16#2026-11-04) | [관계형 데이터 모델링 - 4.3. ERD의 구성요소](https://youtu.be/E6LbuLoU6rc?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=7) | 데이터 모델링 4.3: ERD의 구성요소 |
+|  | [관계형 데이터 모델링 - 4.4. 엔티티 정의](https://youtu.be/5rOOOqBpcYs?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=8) | 데이터 모델링 4.4: 엔티티(Entity) 정의 |
+|  | [관계형 데이터 모델링 - 4.5. 속성 정의](https://youtu.be/87bF4yyfVuY?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=9) | 데이터 모델링 4.5: 속성(Attribute) 정의 |
+|  | [관계형 데이터 모델링 - 4.6. 식별자 지정](https://youtu.be/4i3OUdHqMWc?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=10) | 데이터 모델링 4.6: 식별자(PK) 지정 |
+|  | [관계형 데이터 모델링 - 4.7. 엔티티간의 연결](https://youtu.be/wd-hcHHnNBY?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=11) | 데이터 모델링 4.7: 엔티티 간의 연결(관계) |
+| [11/05](https://www.slog.gg/p/16#2026-11-05) | [관계형 데이터 모델링 - 4.8. Cardinality](https://youtu.be/RHrp8xsgVr8?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=12) | 데이터 모델링 4.8: Cardinality (1:1, 1:N, N:M) |
+|  | [관계형 데이터 모델링 - 4.9. Optionality](https://youtu.be/N9NeNEhwGBY?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=13) | 데이터 모델링 4.9: Optionality (필수/선택 관계) |
+|  | [관계형 데이터 모델링 - 4.10. ERD 완성](https://youtu.be/J5b38kTWFNU?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=14) | 데이터 모델링 4.10: ERD 완성 |
+|  | [관계형 데이터 모델링 - 4.11. Entity Relationship Diagr…](https://youtu.be/ozQ2o8oJigc?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=15) | 데이터 모델링 4.11: ERD 작성 도우미 도구 |
+|  | [DB 테이블 설계 잘못하면 어떤 문제가 생길 수 있을까요?](https://youtu.be/JwfQ8ouhAzA) | DB 테이블 설계를 잘못하면 생기는 문제 (이상 현상) |
+| [11/09](https://www.slog.gg/p/16#2026-11-09) | [\[10분 테코톡\] 타미의 Servlet vs Spring](https://youtu.be/2pBsXI01J6M) | Servlet vs Spring |
+|  | [\[10분 테코톡\] 닉의 Spring vs Spring Boot](https://youtu.be/6h9qmKWK6Io) | Spring vs Spring Boot |
+|  | [\[10분 테코톡\] 티버의 API vs Library vs Framework](https://youtu.be/We8JKbNQeLo) | API vs 라이브러리 vs 프레임워크 |
+| [11/10](https://www.slog.gg/p/16#2026-11-10) | [\[10분 테코톡\] 배키의 AOP와 Spring Aop](https://youtu.be/hdO_V7EMU4s) | AOP와 Spring AOP |
+|  | [\[10분 테코톡\] 코기의 Servlet vs Spring](https://youtu.be/calGCwG_B4Y) | Servlet vs Spring (다른 발표자) |
+|  | [try? catch? 예외처리란 뭐 하는 건가요?](https://youtu.be/LQ182IQZfW8) | try-catch 예외처리가 하는 일 |
+| [11/11](https://www.slog.gg/p/16#2026-11-11) | [객체지향 디자인패턴 1](https://youtu.be/lJES5TQTTWE) | 객체지향 디자인패턴 1 |
+|  | [\[10분 테코톡\] 에드의 팩토리 패턴](https://youtu.be/bxlNOb5PDS8) | 팩토리 패턴 |
+|  | [몰입코딩 - 2026-05-28, 라방, WINDOWS 11, 클코 + mattp…](https://www.slog.gg/p/14178) | 강사님 라이브 방송: 클로드코드 + mattpocock skills로 스프링부트 하네스 구축 (Windows) |
+| [11/12](https://www.slog.gg/p/16#2026-11-12) | [관계형 데이터 모델링 - 5.1. 논리적 데이터 모델링](https://youtu.be/WIckks0nJbQ) | 데이터 모델링 5.1: 논리적 데이터 모델링 |
+|  | [관계형 데이터 모델링 - 5.2. 테이블과 컬럼 생성](https://youtu.be/c7o4ygOnP1M) | 데이터 모델링 5.2: 테이블과 컬럼 생성 |
+|  | [관계형 데이터 모델링 - 5.3. 1:1 관계의 처리](https://youtu.be/y6Rpp9yEMQI) | 데이터 모델링 5.3: 1:1 관계 처리 |
+|  | [관계형 데이터 모델링 - 5.4. 1:N 관계의 처리](https://youtu.be/X0pby7zzfVE) | 데이터 모델링 5.4: 1:N 관계 처리 |
+|  | [\[10분 테코톡\] 안돌의 INDEX](https://youtu.be/NkZ6r6z2pBg) | DB 인덱스(INDEX) |
+| [11/13](https://www.slog.gg/p/16#2026-11-13) | [관계형 데이터 모델링 - 5.5.1. N:M 관계의 처리](https://youtu.be/PN121bbdgSM) | 데이터 모델링 5.5.1: N:M 관계 처리 (연결 테이블) |
+|  | [관계형 데이터 모델링 - 5.5.2. N:M 관계의 처리 - 내용 정정](https://youtu.be/wZnlUeJgDF0) | 데이터 모델링 5.5.2: N:M 관계 처리 (내용 정정) |
+|  | [관계형 데이터 모델링 - 6.1. 정규화 소개](https://youtu.be/iu8W0zCiGb8?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=22) | 데이터 모델링 6.1: 정규화 소개 |
+|  | [관계형 데이터 모델링 - 6.2. 제1 정규화](https://youtu.be/FYDHJbIwm5Y?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=23) | 데이터 모델링 6.2: 제1 정규화 |
+|  | [관계형 데이터 모델링 - 6.3. 제2 정규화](https://youtu.be/7meeyknh7yE?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=24) | 데이터 모델링 6.3: 제2 정규화 |
+|  | [관계형 데이터 모델링 - 6.4. 제3 정규화](https://youtu.be/aS9FoCNlt3o?list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=25) | 데이터 모델링 6.4: 제3 정규화 |
+| [11/16](https://www.slog.gg/p/16#2026-11-16) | [\[10분 테코톡\] 피카의 TDD와 단위테스트](https://youtu.be/3LMmPXoGI9Q) | TDD와 단위 테스트 |
+|  | [\[10분 테코톡\] 돔푸의 좋은 테스트](https://youtu.be/APpUBvLRFJo) | 좋은 테스트란 무엇인지 |
+| [11/17](https://www.slog.gg/p/16#2026-11-17) | [정적 웹은 뭐고 동적 웹은 뭔가요?](https://youtu.be/C06xRvXIAUk) | 정적 웹 vs 동적 웹 |
+|  | [비개발자 바이브코더가 가장 두려워하는 단어 '백엔드' 딱 이 내용만 알면 됩니다](https://www.youtube.com/watch?v=0SGfDKMLdaI&list=PL_2HfE1lhmxLu5t30RgaPHpv0UzXM8EsJ&index=3) | 백엔드가 무엇인지 핵심만 |
+|  | [아파치, NginX, 톰캣이 뭔가요? (+ 웹서버, WAS, 로드밸런싱, 프록시)](https://youtu.be/Zimhvf2B7Es) | 아파치·Nginx·톰캣 (웹서버, WAS, 로드밸런싱, 프록시) |
+|  | [\[10분 테코톡\] 희봉의 웹서버 vs WAS](https://youtu.be/NyhbNtOq0Bc) | 웹서버 vs WAS |
+| [11/18](https://www.slog.gg/p/16#2026-11-18) | [\[코딩만화\] 왜 웹 개발자들은 익스플로러를 싫어하나요?](https://youtu.be/T8r-6mMlzWg) | 웹 개발자들이 익스플로러를 싫어한 이유 (브라우저 호환성) |
+|  | [\[10분 테코톡\] 루나의 Gradle](https://youtu.be/ntOH2bWLWQs) | Gradle 빌드 도구 |
+| [11/19](https://www.slog.gg/p/16#2026-11-19) | [고졸이 OpenAI 연구원 된 비결 5가지 📌](https://youtu.be/7WBW3pccAXA) | 고졸 출신 OpenAI 연구원의 공부법 5가지 (동기부여) |
+|  | [공부하기 싫어 몸서리쳐질 때 '이것'부터 해보세요. 효과가 좋습니다 (박문호 뇌과…](https://youtu.be/Ek_CMWVd_0I) | 공부하기 싫을 때 해볼 것 (뇌과학 공부법) |
+|  | [개발자 알쓸신잡 : 7. IntelliJ 느림 이슈 해결](https://youtu.be/cNa1rOdm0ZQ) | IntelliJ가 느릴 때 해결법 |
+| [11/20](https://www.slog.gg/p/16#2026-11-20) | [도커가 뭐고 왜 쓰는건가요?](https://youtu.be/tPjpcsgxgWc) | 도커(Docker)가 무엇이고 왜 쓰는지 |
+|  | [비개발자 바이브코더로서 웹 개발에 대해 알…](https://www.youtube.com/watch?v=rESpjQLptUs&list=PL_2HfE1lhmxLu5t30RgaPHpv0UzXM8EsJ&index=5) | 웹서버와 배포 기본 지식 |
+|  | [가장 쉬운 리눅스 강좌](https://youtu.be/tPWBF13JIVk) | 리눅스 기초 강좌 |
+|  | [가장 쉽게 배우는 도커](https://youtu.be/hWPv9LMlme8) | 도커 기초 실습 |
+|  | [셸 스크립팅 에센스 E01 - 셸. 커널. 터미널. (shell. kernel.…](https://youtu.be/9ZLSLi5a6Xw) | 셸·커널·터미널 개념 (셸 스크립팅 1화) |
+| [11/23](https://www.slog.gg/p/16#2026-11-23) | [\[10분 테코톡\] 리차드의 @Transactional](https://youtu.be/taAp_u83MwA) | @Transactional (트랜잭션) |
+|  | [DB 인덱스(DB index) !! 핵심만 모아서 설명합니다 !! (31분이 아깝…](https://youtu.be/IMDH4iAQ6zM) | DB 인덱스 핵심 정리 |
+|  | [DBCP (DB connection pool)의 개념부터 설정 방법까지! hika…](https://youtu.be/zowzVqx3MQ4) | DB 커넥션 풀(DBCP)과 HikariCP 설정 |
+|  | [index가 뭔지 설명해보세요 (개발면접시간)](https://youtu.be/iNvYsGKelYs) | 면접 질문: 인덱스가 뭔지 설명해보세요 |
+| [11/24](https://www.slog.gg/p/16#2026-11-24) | [(1부) B tree의 개념과 특징, 데이터 삽입이 어떻게 동작하는지를 설명합니다…](https://youtu.be/bqkcoSm_rCs) | B-tree 1부: 개념과 데이터 삽입 |
+|  | [(2부) B tree 데이터 삭제 동작 방식을 설명합니다 (DB 인덱스과 관련있는…](https://youtu.be/H_u28u0usjA) | B-tree 2부: 데이터 삭제 |
+|  | [(3부) B tree가 왜 DB 인덱스(index)로 사용되는지를 설명합니다](https://youtu.be/liPSnc6Wzfk) | B-tree 3부: B-tree가 DB 인덱스로 쓰이는 이유 |
+| [11/25](https://www.slog.gg/p/16#2026-11-25) | [클로드코드 50분 마스터 · 바이브코딩 완전 초보자용](https://www.youtube.com/watch?v=xjHR00fV-XQ) | 클로드코드 사용법 50분 (입문) |
+|  | [SNS에서 난리났다는데.. 맷 포콕 AI코딩 스킬 업데이트 완벽 정리](https://www.youtube.com/watch?v=ZE4hmiGglTM) | 맷 포콕 AI 코딩 스킬 업데이트 정리 |
+|  | [이제는 정말 모르면 안되는 Ai 필수용어 10개 완벽정리 (7분 컷)](https://www.youtube.com/watch?v=T4e0T8fBllM) | 꼭 알아야 할 AI 용어 10개 |
+|  | [바이브코딩 원리는 알고 하세요 · 모든개발 지식부터 도구까지 이거 하나로 이해하기…](https://www.youtube.com/watch?v=bB37cJ-13pI) | 바이브코딩 원리와 개발 지식 90분 총정리 |
+|  | [몰입코딩 - 2026-06-01, 라방, MAC OS, 클코 + mattpococ…](https://www.slog.gg/p/14179) | 강사님 라이브 방송: 클로드코드 + mattpocock skills로 스프링부트 하네스 구축 (macOS) |
+| [12/07](https://www.slog.gg/p/16#2026-12-07) | [쿠키, 세션, 캐시가 뭔가요?](https://youtu.be/OpoVuwxGRDI) | 쿠키, 세션, 캐시가 무엇인지 |
+|  | [쿠키란 무엇일까? 개념, 필요성, 구성 요소, 사용 정책](https://youtu.be/JRXs0gZISwI) | 쿠키의 개념, 필요성, 구성 요소, 사용 정책 |
+|  | [세션 vs 토큰 vs 쿠키? 기초개념 잡아드림. 10분 순삭!](https://youtu.be/tosLBcAX1vk) | 세션 vs 토큰 vs 쿠키 기초 개념 |
+| [12/08](https://www.slog.gg/p/16#2026-12-08) | [WEB2 - OAuth 2.0 : 1.수업소개](https://youtu.be/hm2r6LtUbk8&list=PLuHgQVnccGMA4guyznDlykFJh28_R08Q-&index=1) | OAuth 2.0 1: 수업 소개 (소셜 로그인의 원리) |
+|  | [WEB2 - OAuth 2.0 : 2. 역할](https://youtu.be/vo_0PW3V5zU&list=PLuHgQVnccGMA4guyznDlykFJh28_R08Q-&index=2) | OAuth 2.0 2: 역할 (User, Client, Resource Server, Authorization Server) |
+|  | [WEB2 - OAuth 2.0 : 3. 등록](https://youtu.be/_mm5ks5aWQ4&list=PLuHgQVnccGMA4guyznDlykFJh28_R08Q-&index=3) | OAuth 2.0 3: 클라이언트 등록 (client id, secret, redirect URL) |
+| [12/09](https://www.slog.gg/p/16#2026-12-09) | [WEB2 - OAuth 2.0 : 4. Resource Owner의 승인](https://youtu.be/UH5XnjkBqKE&list=PLuHgQVnccGMA4guyznDlykFJh28_R08Q-&index=4) | OAuth 2.0 4: Resource Owner(사용자)의 승인 |
+|  | [WEB2 - OAuth 2.0 : 5. Resource Server의 승인](https://youtu.be/O0Rx9SRPzs4&list=PLuHgQVnccGMA4guyznDlykFJh28_R08Q-&index=5) | OAuth 2.0 5: Resource Server의 승인 (authorization code) |
+|  | [WEB2 - OAuth 2.0 : 6. 액세스 토큰 발급](https://youtu.be/BofCK1oWAyc&list=PLuHgQVnccGMA4guyznDlykFJh28_R08Q-&index=6) | OAuth 2.0 6: 액세스 토큰 발급 |
+| [12/10](https://www.slog.gg/p/16#2026-12-10) | [WEB2 - OAuth 2.0 : 7. API 호출](https://youtu.be/Avdyl5FWdwA&list=PLuHgQVnccGMA4guyznDlykFJh28_R08Q-&index=7) | OAuth 2.0 7: 액세스 토큰으로 API 호출 |
+|  | [WEB2 - OAuth 2.0 : 8. refresh token](https://youtu.be/9eKIYjcPXp4&list=PLuHgQVnccGMA4guyznDlykFJh28_R08Q-&index=8) | OAuth 2.0 8: 리프레시 토큰으로 토큰 재발급 |
+|  | [WEB2 - OAuth 2.0 : 9.수업을 마치며](https://youtu.be/XpBf7ZiT_do&list=PLuHgQVnccGMA4guyznDlykFJh28_R08Q-&index=9) | OAuth 2.0 9: 수업을 마치며 |
+| [12/14](https://www.slog.gg/p/16#2026-12-14) | [생활코딩 - JWT](https://youtu.be/36lpDzQzVXs) | JWT: 서명된 편지 (내용은 누구나 읽지만 위조는 불가) |
+|  | [\[10분 테코톡\] 사나, 수양의 웹세계 문지기 HTTP와 HTTPS 부수기!](https://youtu.be/QAMX_ykkEeE) | HTTP(stateless, 상태코드)와 HTTPS(암호화·인증서) |
+| [12/15](https://www.slog.gg/p/16#2026-12-15) | [\[10분 테코톡\] 듀이의 Annotation, 알고 사용하시나요?](https://youtu.be/NdTgIXLm-Nk) | 자바 어노테이션(Annotation)의 원리와 사용법 |
+|  | [\[10분 테코톡\] 후유의 불변 객체와 final](https://youtu.be/u4ulaQ4-dw4) | 불변 객체와 final 키워드 |
+| [12/16](https://www.slog.gg/p/16#2026-12-16) | [\[10분 테코톡\] 루나의 페어 프로그래밍](https://youtu.be/mOw2fpk1ok0) | 페어 프로그래밍 방법과 장점 |
+|  | [\[10분 테코톡\] 머피의 객체지향은 왜 개발자를 예민하게 하는가?](https://youtu.be/6EMtVE5wFvI&t) | 객체지향이 개발자를 예민하게 하는 이유 (좋은 설계 고민) |
 
 ## 📚 강의 시리즈 모음
 | 시리즈 (강사님 강의 노트) |
