@@ -126,7 +126,7 @@
 | 날짜 | 요일 | 오늘 배운 내용 | 수업 (강의 노트) | 과제 | 스터디 가이드 |
 |---|---|---|---|---|---|
 | [2026-12-14](https://www.slog.gg/p/16#2026-12-14) | 월 | 할일 수정(prompt), 토큰 재발급, DB 조회 없는 인증, 관리자 API, BCrypt, 시큐리티 필터 | [프론트 기초(리액트, 테일윈드) 53강](https://www.slog.gg/p/14149#53강)<br>[스프링부트, 인증, 인가 76~112강](https://www.slog.gg/p/14181#76강) |  | [📖 가이드](guides/2026-12-14.md) |
-| [2026-12-15](https://www.slog.gg/p/16#2026-12-15) | 화 | 스프링 시큐리티 커스텀 인증 필터, SecurityUser, 관리자 인가 처리 | [프론트 기초(리액트, 테일윈드) 54강](https://www.slog.gg/p/14149#54강)<br>[스프링부트, 인증, 인가 113~122강](https://www.slog.gg/p/14181#113강)<br>[스프링부트, Next.js, 개발환경세팅, 인증, 인가 1~13강](https://www.slog.gg/p/14183#1강) |  | ⏳ 예정 |
+| [2026-12-15](https://www.slog.gg/p/16#2026-12-15) | 화 | 할일 체크박스, SecurityContext, 시큐리티 인가, Next.js 연동, openapi-typescript | [프론트 기초(리액트, 테일윈드) 54강](https://www.slog.gg/p/14149#54강)<br>[스프링부트, 인증, 인가 113~122강](https://www.slog.gg/p/14181#113강)<br>[스프링부트, Next.js, 개발환경세팅, 인증, 인가 1~13강](https://www.slog.gg/p/14183#1강) |  | [📖 가이드](guides/2026-12-15.md) |
 | [2026-12-16](https://www.slog.gg/p/16#2026-12-16) | 수 | 시큐리티 컨텍스트, 잭슨 ObjectMapper, @WithUserDetails 테스트, Next.js 인증 연동 | [스프링부트, 인증, 인가 123~132강](https://www.slog.gg/p/14181#123강)<br>[프론트 기초(리액트, 테일윈드) 55~64강](https://www.slog.gg/p/14149#55강)<br>[스프링부트, Next.js, 개발환경세팅, 인증, 인가 14~77강](https://www.slog.gg/p/14183#14강)<br>프로젝트 2 참고: [스프링부트, Next.js, 소셜로그인 1~37강](https://www.slog.gg/p/14184#1강) |  | ⏳ 예정 |
 | [2026-12-17](https://www.slog.gg/p/16#2026-12-17) | 목 | 프로젝트 2: 자율 REST API 구현 | [프로젝트 2] - 자율 REST API 구현 프로젝트 |  | ⏳ 예정 |
 | [2026-12-18](https://www.slog.gg/p/16#2026-12-18) | 금 | 프로젝트 2: 자율 REST API 구현 | [프로젝트 2] - 자율 REST API 구현 프로젝트 |  | ⏳ 예정 |
